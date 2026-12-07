@@ -6,7 +6,7 @@ Interested in **Cybersecurity**, **Identity & Access Management (IAM)**, **IT/Te
 
 Currently preparing for **CompTIA Security+** and **Microsoft SC-300**.
 
-## Technical Skills & Interests
+## Technical Skills
 - **Operating Systems:** Windows, macOS, Linux
 - **Cybersecurity & IAM:** Active Directory, Authentication, Security Monitoring, Threat Detection
 - **Networking:** TCP/IP, DNS, VPN, Firewalls, Wireshark
@@ -14,7 +14,7 @@ Currently preparing for **CompTIA Security+** and **Microsoft SC-300**.
 - **Tools & Platform:** Git, GitHub, Oracle VirtualBox, Microsoft 365, Visual Studio Code
 - **Other:** ArcGIS Online, Tableau, Smartsheet
 
-## Certifications 
+## Certifications & Training
 
 - **CompTIA Security+** - *In-Progress*
 - **Microsoft SC-300: Identity and Access Administrator** - *In-Progress*
