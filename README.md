@@ -22,8 +22,7 @@ Currently preparing for **CompTIA Security+** and **Microsoft SC-300**.
 - **CodePath Intro to Technical Interview Prep (TIP101)** - *Aug 2025*
 
 **Connect With Me**
-- 💼 [**LinkedIn**](https://www.linkedin.com/in/paulidemudia/)
-- 🔐 [**TryHackMe**](https://tryhackme.com/p/pidemu)
+- 💼 [**LinkedIn**](https://www.linkedin.com/in/paulidemudia/)  🔐 [**TryHackMe**](https://tryhackme.com/p/pidemu) 
 
 
 ---
